@@ -1,0 +1,13 @@
+.trainers-page-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 38px;
+}
+
+@media (max-width: 1023px) {
+  .trainers-page-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

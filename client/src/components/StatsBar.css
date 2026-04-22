@@ -1,0 +1,31 @@
+.stats-bar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-top: -32px;
+  position: relative;
+  z-index: 2;
+}
+
+.stats-item {
+  padding: 8px;
+}
+
+.stats-value {
+  margin: 0;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 3rem;
+  letter-spacing: 0.05em;
+  color: #ffffff;
+}
+
+.stats-label {
+  color: #8f8f8f;
+}
+
+@media (max-width: 767px) {
+  .stats-bar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+

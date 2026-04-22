@@ -1,0 +1,41 @@
+.contact-page-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 22px;
+  margin-top: 36px;
+}
+
+.contact-info h3 {
+  margin: 0 0 14px;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2.3rem;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+}
+
+.contact-info p,
+.contact-info li {
+  color: #9f9f9f;
+  line-height: 1.8;
+}
+
+.contact-info ul {
+  margin-top: 18px;
+  display: grid;
+  gap: 8px;
+}
+
+.contact-success {
+  margin-top: 20px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: rgba(200, 241, 53, 0.12);
+  color: #c8f135;
+}
+
+@media (max-width: 1023px) {
+  .contact-page-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

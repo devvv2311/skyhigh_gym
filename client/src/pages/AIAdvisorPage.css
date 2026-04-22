@@ -1,0 +1,157 @@
+.ai-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 34px;
+}
+
+.ai-layout {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 22px;
+  margin-top: 24px;
+}
+
+.ai-form {
+  display: grid;
+  gap: 16px;
+  height: fit-content;
+}
+
+.ai-results {
+  display: grid;
+  gap: 20px;
+}
+
+.bmi-card {
+  display: grid;
+  gap: 10px;
+}
+
+.bmi-number,
+.macro-calories {
+  margin: 0;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 3.1rem;
+  color: #ffffff;
+}
+
+.bmi-bar,
+.macro-track {
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.bmi-bar span,
+.macro-track span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: #c8f135;
+}
+
+.macro-card h3,
+.meal-card h3,
+.recommendation-card h3,
+.schedule-card h3 {
+  margin: 0 0 14px;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2rem;
+  color: #ffffff;
+}
+
+.macro-bars,
+.meal-grid,
+.skeleton-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.macro-row {
+  display: grid;
+  grid-template-columns: 80px 1fr 54px;
+  gap: 12px;
+  align-items: center;
+}
+
+.meal-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.meal-card ul,
+.schedule-row ul {
+  display: grid;
+  gap: 8px;
+  color: #9f9f9f;
+}
+
+.slider-label {
+  color: #d8d8d8;
+  display: grid;
+  gap: 10px;
+}
+
+.slider-label input {
+  accent-color: #c8f135;
+}
+
+.recommendation-card {
+  border-color: rgba(200, 241, 53, 0.4);
+  box-shadow: 0 0 0 1px rgba(200, 241, 53, 0.16), 0 0 28px rgba(200, 241, 53, 0.13);
+}
+
+.schedule-table {
+  display: grid;
+  gap: 14px;
+}
+
+.schedule-row {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 18px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.schedule-row:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.schedule-row p,
+.ai-note-card p,
+.recommendation-card p {
+  color: #9f9f9f;
+  line-height: 1.8;
+}
+
+.skeleton-card {
+  min-height: 120px;
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.04));
+  background-size: 200% 100%;
+  animation: skeleton-shift 1.2s infinite linear;
+}
+
+.ai-error {
+  margin-top: 20px;
+  color: #f87171;
+}
+
+@keyframes skeleton-shift {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@media (max-width: 1023px) {
+  .ai-layout,
+  .meal-grid,
+  .schedule-row {
+    grid-template-columns: 1fr;
+  }
+}
+

@@ -1,0 +1,55 @@
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 38px;
+}
+
+.why-card {
+  min-height: 240px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.02);
+}
+
+.why-card:hover {
+  box-shadow: 0 0 0 1px rgba(200, 241, 53, 0.22), 0 0 30px rgba(200, 241, 53, 0.12);
+}
+
+.why-icon {
+  width: 58px;
+  height: 58px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 18px;
+  background: rgba(200, 241, 53, 0.08);
+  color: #c8f135;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.4rem;
+  letter-spacing: 0.08em;
+}
+
+.why-card h3 {
+  margin: 18px 0 10px;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2rem;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+}
+
+.why-card p:last-child {
+  color: #9f9f9f;
+  line-height: 1.8;
+}
+
+@media (max-width: 1023px) {
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

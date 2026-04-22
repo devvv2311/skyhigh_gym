@@ -1,0 +1,95 @@
+.plan-card {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.plan-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.plan-card-label {
+  margin-bottom: 10px;
+  color: #8d8d8d;
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  font-size: 0.72rem;
+}
+
+.plan-card h3 {
+  margin: 0;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2.1rem;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+}
+
+.plan-price {
+  margin: 0;
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.plan-price span {
+  margin-left: 8px;
+  font-size: 1rem;
+  color: #8d8d8d;
+}
+
+.plan-features {
+  display: grid;
+  gap: 12px;
+  color: #b5b5b5;
+}
+
+.plan-features li {
+  position: relative;
+  padding-left: 18px;
+}
+
+.plan-features li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: #c8f135;
+}
+
+.plan-badge {
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(200, 241, 53, 0.12);
+  color: #c8f135;
+  font-size: 0.76rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.plan-card-featured {
+  position: relative;
+  border-color: rgba(200, 241, 53, 0.45);
+  box-shadow: 0 0 0 1px rgba(200, 241, 53, 0.16), 0 0 28px rgba(200, 241, 53, 0.15);
+  animation: plan-pulse 2.2s infinite;
+}
+
+.plan-button {
+  margin-top: auto;
+}
+
+@keyframes plan-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 1px rgba(200, 241, 53, 0.18), 0 0 28px rgba(200, 241, 53, 0.12);
+  }
+  50% {
+    box-shadow: 0 0 0 1px rgba(200, 241, 53, 0.45), 0 0 36px rgba(200, 241, 53, 0.25);
+  }
+}
+

@@ -1,0 +1,23 @@
+.floating-join-button {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 30;
+  padding: 15px 20px;
+  border-radius: 999px;
+  background: #c8f135;
+  color: #080808;
+  font-weight: 700;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  transform: translateY(24px);
+  pointer-events: none;
+  transition: all 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.floating-join-visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+

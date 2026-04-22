@@ -1,0 +1,33 @@
+.ripple-button {
+  position: relative;
+  overflow: hidden;
+}
+
+.ripple-label,
+.ripple-holder {
+  position: relative;
+  z-index: 1;
+}
+
+.ripple-holder {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.ripple-wave {
+  position: absolute;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.25);
+  transform: scale(0);
+  animation: ripple-expand 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes ripple-expand {
+  to {
+    opacity: 0;
+    transform: scale(2.6);
+  }
+}
+

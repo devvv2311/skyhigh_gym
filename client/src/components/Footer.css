@@ -1,0 +1,32 @@
+.site-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(12, 12, 12, 0.9);
+}
+
+.site-footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+.footer-brand {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.8rem;
+  letter-spacing: 0.08em;
+  color: #ffffff;
+}
+
+.footer-copy,
+.footer-meta {
+  color: #9f9f9f;
+  max-width: 420px;
+}
+
+@media (max-width: 767px) {
+  .site-footer-inner {
+    flex-direction: column;
+  }
+}
+

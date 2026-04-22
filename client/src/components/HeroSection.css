@@ -1,0 +1,97 @@
+.hero-section {
+  position: relative;
+  overflow: hidden;
+  padding: 52px 0 60px;
+}
+
+.hero-glow {
+  position: absolute;
+  inset: -120px auto auto 55%;
+  width: 440px;
+  height: 440px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(200, 241, 53, 0.18), transparent 65%);
+  filter: blur(18px);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 36px;
+  align-items: center;
+  min-height: calc(100vh - 120px);
+}
+
+.hero-copy {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-eyebrow {
+  margin-bottom: 18px;
+  color: #c8f135;
+  text-transform: uppercase;
+  letter-spacing: 0.38em;
+  font-size: 0.85rem;
+}
+
+.hero-copy h1 {
+  margin: 0;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(4rem, 9vw, 7.4rem);
+  line-height: 0.92;
+  letter-spacing: 0.03em;
+  color: #ffffff;
+  will-change: transform;
+}
+
+.hero-copy p {
+  max-width: 560px;
+  margin-top: 24px;
+  color: #adadad;
+  line-height: 1.9;
+  font-size: 1.04rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.hero-visual {
+  position: relative;
+  padding: 16px;
+}
+
+.hero-visual img {
+  width: 100%;
+  height: 580px;
+  object-fit: cover;
+  border-radius: 30px;
+}
+
+.hero-visual-note {
+  position: absolute;
+  left: 34px;
+  right: 34px;
+  bottom: 34px;
+  padding: 16px 18px;
+  border-radius: 20px;
+  background: rgba(8, 8, 8, 0.72);
+  backdrop-filter: blur(14px);
+  color: #d8d8d8;
+}
+
+@media (max-width: 1023px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .hero-copy h1 {
+    transform: none !important;
+  }
+}
+

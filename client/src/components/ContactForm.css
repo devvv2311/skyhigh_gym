@@ -1,0 +1,33 @@
+.contact-form {
+  display: grid;
+  gap: 16px;
+}
+
+.site-input {
+  width: 100%;
+  padding: 15px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.03);
+  color: #ffffff;
+  outline: none;
+  transition: border-color 300ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 300ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 300ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.site-input:focus {
+  border-color: rgba(200, 241, 53, 0.6);
+  box-shadow: 0 0 0 4px rgba(200, 241, 53, 0.09);
+  transform: translateY(-1px);
+}
+
+.site-textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+.form-error {
+  color: #f87171;
+}
+

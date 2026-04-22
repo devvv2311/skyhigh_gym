@@ -1,0 +1,39 @@
+.section-intro {
+  max-width: 760px;
+}
+
+.section-intro-centered {
+  margin: 0 auto;
+  text-align: center;
+}
+
+.section-eyebrow {
+  margin-bottom: 14px;
+  color: #c8f135;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.35em;
+}
+
+.section-title {
+  margin: 0;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(2.6rem, 5vw, 4.5rem);
+  line-height: 0.95;
+  letter-spacing: 0.03em;
+  color: #ffffff;
+}
+
+.section-description {
+  margin-top: 16px;
+  max-width: 640px;
+  color: #9f9f9f;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.section-intro-centered .section-description {
+  margin-left: auto;
+  margin-right: auto;
+}
+

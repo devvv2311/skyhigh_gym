@@ -1,0 +1,193 @@
+.admin-panel {
+  margin-top: 34px;
+}
+
+.admin-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.admin-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.admin-section-stack {
+  display: grid;
+  gap: 22px;
+}
+
+.admin-overview {
+  display: grid;
+  gap: 22px;
+}
+
+.admin-stats-grid,
+.admin-data-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.admin-stats-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.admin-stat-card h3,
+.admin-export-card h3,
+.admin-form h3,
+.admin-list-header h3,
+.admin-data-head h3 {
+  margin: 0;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2rem;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+}
+
+.admin-stat-label,
+.admin-stat-note,
+.admin-data-head p,
+.admin-data-head span,
+.message-body,
+.admin-empty-state p,
+.admin-export-card p,
+.admin-data-line {
+  color: #9f9f9f;
+}
+
+.admin-stat-label {
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.78rem;
+}
+
+.admin-stat-note {
+  margin-top: 10px;
+  line-height: 1.7;
+}
+
+.admin-export-card {
+  display: grid;
+  gap: 18px;
+}
+
+.admin-export-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.admin-form {
+  display: grid;
+  gap: 16px;
+  max-width: 720px;
+}
+
+.admin-list-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.admin-data-card {
+  display: grid;
+  gap: 14px;
+}
+
+.admin-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.admin-delete-button {
+  border-color: rgba(248, 113, 113, 0.22);
+  color: #ffb4b4;
+}
+
+.admin-delete-button:hover {
+  border-color: rgba(248, 113, 113, 0.4);
+  background: rgba(248, 113, 113, 0.08);
+}
+
+.admin-data-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.message-body,
+.admin-data-line {
+  margin: 0;
+  line-height: 1.8;
+}
+
+.admin-tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.admin-tag-list li {
+  padding: 10px 14px;
+  border: 1px solid rgba(200, 241, 53, 0.18);
+  border-radius: 999px;
+  background: rgba(200, 241, 53, 0.08);
+  color: #d8d8d8;
+}
+
+.admin-link {
+  color: #c8f135;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.admin-helper-text {
+  margin: -6px 0 0;
+  color: #9f9f9f;
+  line-height: 1.6;
+}
+
+.admin-file-input {
+  padding-block: 18px;
+}
+
+.admin-trainer-preview {
+  width: 100%;
+  max-width: 220px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.admin-empty-state {
+  text-align: center;
+}
+
+@media (max-width: 991px) {
+  .admin-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .admin-toolbar,
+  .admin-list-header,
+  .admin-data-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .admin-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}

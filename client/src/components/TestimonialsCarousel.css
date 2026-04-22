@@ -1,0 +1,42 @@
+.testimonials-track {
+  overflow: hidden;
+  margin-top: 38px;
+}
+
+.testimonials-strip {
+  display: flex;
+  gap: 22px;
+  width: max-content;
+  animation: testimonials-scroll 12s infinite linear;
+}
+
+.testimonial-card {
+  width: min(360px, 86vw);
+}
+
+.testimonial-stars {
+  color: #c8f135;
+  letter-spacing: 0.2em;
+}
+
+.testimonial-card h3 {
+  margin: 14px 0 12px;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2rem;
+  color: #ffffff;
+}
+
+.testimonial-card p:last-child {
+  line-height: 1.8;
+  color: #9f9f9f;
+}
+
+@keyframes testimonials-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(calc(-50% - 11px));
+  }
+}
+

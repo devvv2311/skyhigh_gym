@@ -1,0 +1,37 @@
+.auth-page {
+  max-width: 560px;
+}
+
+.auth-card {
+  display: grid;
+  gap: 16px;
+  margin-top: 34px;
+}
+
+.auth-card h3 {
+  margin: 0;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2rem;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+}
+
+.auth-card p,
+.auth-status,
+.auth-helper {
+  color: #9f9f9f;
+}
+
+.auth-status {
+  margin: 0;
+}
+
+.auth-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.auth-helper a {
+  color: #c8f135;
+}
