@@ -1,18 +1,18 @@
-# SkyHigh Gym & Fitness
+# SkyHigh Gym
 
-A premium-looking MERN gym website with routed pages, AI advisor tools, a custom membership builder, admin message view, and smooth Apple-style scroll animations.
+SkyHigh Gym is a MERN fitness website with AI-assisted diet planning, BMI insight, membership customization, trainer management, and an admin dashboard.
 
 ## Tech Stack
 
 - Frontend: React + Vite + React Router
 - Backend: Node.js + Express
 - Database: MongoDB + Mongoose
-- Styling: Tailwind available, custom component CSS used for this upgrade
+- Styling: Custom CSS with Tailwind available in the project
 
 ## Project Structure
 
 ```text
-skyhigh-gym-fitness/
+skyhigh-gym/
   client/
   server/
 ```
@@ -66,8 +66,12 @@ VITE_API_URL=http://localhost:5001/api
 
 - `GET /api/plans`
 - `POST /api/plans` (admin only)
+- `PUT /api/plans/:id` (admin only)
+- `DELETE /api/plans/:id` (admin only)
 - `GET /api/trainers`
 - `POST /api/trainers` (admin only)
+- `PUT /api/trainers/:id` (admin only)
+- `DELETE /api/trainers/:id` (admin only)
 - `GET /api/contact` (admin only)
 - `POST /api/contact`
 - `GET /api/custom-plans` (admin only)
@@ -96,11 +100,9 @@ VITE_API_URL=http://localhost:5001/api
 
 ## Notes
 
-- The design uses `#080808`, `#161616`, `#d8d8d8`, and accent `#c8f135`.
-- Fonts are `Bebas Neue` for headings and `DM Sans` for body text.
-- Scroll reveals use a custom `useReveal` hook with IntersectionObserver.
-- The AI Advisor now calls Ollama through the Express backend and expects JSON-only responses.
-- The default AI setup now prefers lightweight Ollama models for faster replies.
-- MongoDB runs in Docker, so you do not need a local MongoDB installation for this setup.
-- Install Ollama from `https://ollama.com/` and keep it running before you start Docker.
-- Admin login is bootstrapped from the env credentials on server start. Change the example admin password before deploying anywhere public.
+- The AI advisor prefers lightweight Ollama models for faster replies.
+- Trainer images can be uploaded from the admin panel.
+- Admin can create, edit, and delete plans and trainers.
+- MongoDB runs in Docker, so you do not need a separate local MongoDB installation for this setup.
+- Install Ollama from `https://ollama.com/` and keep it running before starting Docker.
+- Admin login is bootstrapped from env credentials on server start. Change the example password before any real deployment.
